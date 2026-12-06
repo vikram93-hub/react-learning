@@ -1,0 +1,52 @@
+.body{
+  font-family: 'Roboto', sans-serif;
+}
+
+.color-picker-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.h1{
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font: bold;
+}
+
+.color-display{
+  width: 200px;
+  height: 200px;
+  display: flex;
+  border-radius: 50%;
+  margin-bottom: 25px;
+  border-radius: 25px;
+  transition: 0.25 ease-in-out;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid hsl(0, 0%, 80%);
+}
+
+.color-display p{
+  font-size: 1rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 20%);
+  text-align: center;
+} 
+
+.label{
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.input[type="color"]{
+  width: 200px;
+  height: 50px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+} 
+
+
