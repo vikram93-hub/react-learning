@@ -1,0 +1,88 @@
+body{
+    background-color: #080404;
+    margin: 0;
+    padding: 0;
+}
+
+.to-do-list{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+
+h1{
+    font-size: 4rem;
+}
+
+button{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+.add-button{
+    background-color: #4CAF50;
+
+}
+.add-button:hover{
+    background-color: #45a049;
+}
+
+.delete-button{
+    background-color: #f44336;
+}
+.delete-button:hover{
+    background-color: #da190b;
+}
+.move-button{
+    background-color: #008CBA;
+}
+.move-button:hover{
+    background-color: #007bb5;
+}
+
+input[type="text"]{
+    font-size: 1.5rem;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+    color: #333;
+}
+
+ol{
+    list-style-type: none;
+    
+    margin-top: 20px;
+
+
+li{
+    font-size: 1.5rem;
+    padding: 10px;
+    
+    display: flex;
+    
+    align-items: center;
+    font-weight: bold;
+    background-color: #f9f9f9;
+    border: 3px solid #ddd;
+    border-radius: 5px;
+}}
+
+.text{
+    flex: 1
+
+}
+
+.delete-button, .move-button{
+    margin-left: 10px;
+    padding: 5px 10px;
+    font-size: 1.2rem;
+    
+}
