@@ -16,7 +16,7 @@ A simple, day-by-day React practice repository built with **React 19** and **Vit
 - `useEffect` and side effects
 - `useContext` for shared data
 - `useRef` for direct DOM access
-- Complete mini-projects: a digital clock and a to-do list
+- Complete mini-projects: a digital clock, a to-do list, and a stopwatch
 
 ## Day-by-Day Learning Path
 
@@ -58,6 +58,15 @@ A simple, day-by-day React practice repository built with **React 19** and **Vit
 - Moves tasks up or down in the list
 - Uses controlled input for entering a new task
 
+### Stop-Watch
+
+[Stop-Watch](./Stop-Watch) contains a stopwatch with start, stop, and reset controls.
+
+- Tracks elapsed time with `useState` and `useRef`
+- Uses `useEffect` to manage the timer interval
+- Calculates accurate elapsed time with `Date.now()`
+- Displays hours, minutes, seconds, and hundredths of a second
+
 ## Folder Notes
 
 - Some day folders contain a nested project folder, such as `Day-03/Day-03` and `Day-06/Day-06`. These are duplicate Vite project copies.
@@ -98,7 +107,7 @@ npm run dev
 3. Study **Day-09** and **Day-11** for array state updates.
 4. Learn side effects in **Day-12**.
 5. Explore shared state with **Day-14** and DOM references with **Day-15**.
-6. Finish with the **Digital Clock** and **To-Do List** projects.
+6. Finish with the **Digital Clock**, **To-Do List**, and **Stop-Watch** projects.
 
 ## Technologies Used
 
